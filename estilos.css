@@ -86,8 +86,8 @@ p{margin:0}
 
 /* ---------- Manifiesto breve ---------- */
 .porque{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:clamp(24px,5vw,72px);align-items:start}
-.porque__curva{width:100%;max-width:300px}
-.porque__curva text{font:800 31px var(--display);fill:var(--tinta);letter-spacing:.04em}
+.porque__curva{width:100%;max-width:320px;overflow:visible}
+.porque__curva text{font:800 28px var(--display);fill:var(--tinta);letter-spacing:.04em}
 .ideas{list-style:none;margin:0;padding:0;counter-reset:idea;display:grid;gap:0}
 .ideas li{counter-increment:idea;display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px 0;border-top:1.5px solid var(--tinta)}
 .ideas li::before{content:counter(idea);font:900 34px/1 var(--display);color:var(--magenta)}
