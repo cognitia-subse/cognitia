@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CognitIA | Pensar antes de delegar</title>
+<meta name="description" content="CognitIA fortalece el criterio y el pensamiento crítico de los equipos de la Subse, con la IA como complemento.">
+<meta property="og:title" content="CognitIA | Pensar antes de delegar">
+<meta property="og:description" content="Experimentos, diagnósticos y recursos para usar la IA con criterio propio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Principal">
+  <div class="envoltorio">
+    <a class="nav__marca" href="#inicio">COGNIT<span>IA</span></a>
+    <button class="nav__menu" id="nav-menu" aria-expanded="false" aria-controls="nav-links">Menú</button>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#laboratorio">Laboratorio</a></li>
+      <li><a href="#observatorio">Observatorio</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#manifiesto">Manifiesto</a></li>
+    </ul>
+    <button class="btn btn--principal btn--nav" data-abrir-diagnostico>Llevá CognitIA a tu equipo</button>
+  </div>
+</nav>
+
+<main>
+  <!-- ===================== INICIO ===================== -->
+  <div class="vista" data-vista="inicio">
+    <header class="hero">
+      <div class="envoltorio">
+        <div class="hero__meta"><span>AI+Equipo | SSCDI</span><span>Pensar antes de delegar</span></div>
+        <h1 class="hero__logo">
+          <svg viewBox="0 0 1000 150" role="img" aria-label="CognitIA">
+            <text x="0" y="138" font-size="182" textLength="1000" lengthAdjust="spacingAndGlyphs">COGNIT<tspan class="ia">IA</tspan></text>
+          </svg>
+        </h1>
+        <div class="hero__abajo">
+          <p class="hero__bajada" id="inicio-bajada"></p>
+          <div class="hero__acciones">
+            <button class="btn btn--principal" data-abrir-diagnostico>Llevá CognitIA a tu equipo</button>
+            <a class="btn" href="#recursos">Explorá recursos</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="seccion seccion--pegada" aria-labelledby="porque-titulo">
+      <div class="envoltorio porque">
+        <div>
+          <svg class="porque__curva" viewBox="0 0 320 200" aria-hidden="true">
+            <path id="arco" d="M 20 175 A 145 145 0 0 1 305 160" fill="none"/>
+            <text><textPath href="#arco" startOffset="4%">¿POR QUÉ EXISTE?</textPath></text>
+          </svg>
+          <h2 class="oculto" id="porque-titulo">Por qué existe CognitIA</h2>
+        </div>
+        <div>
+          <ol class="ideas" id="inicio-ideas"></ol>
+          <a class="btn porque__link" href="#manifiesto">Leé el manifiesto completo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--pegada" aria-labelledby="hallazgos-titulo">
+      <div class="envoltorio">
+        <div class="cabeza">
+          <h2 class="titulo" id="hallazgos-titulo">Lo que encontramos</h2>
+          <p class="bajada" id="hallazgos-bajada"></p>
+        </div>
+        <div class="hallazgos" id="inicio-hallazgos"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--pegada" aria-labelledby="lineas-titulo">
+      <div class="envoltorio">
+        <div class="cabeza">
+          <h2 class="titulo" id="lineas-titulo">Qué hacemos</h2>
+          <p class="bajada">Tres líneas de trabajo para que la IA potencie las capacidades de los equipos.</p>
+        </div>
+        <div class="lineas" id="inicio-lineas"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--pegada" aria-labelledby="recorrido-titulo">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo" id="recorrido-titulo">Recorrido</h2></div>
+        <ol class="recorrido" id="inicio-recorrido"></ol>
+      </div>
+    </section>
+
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio">
+        <div class="llamado">
+          <span class="sticker magenta" style="color:#fff">4 preguntas</span>
+          <h2>¿Qué necesita tu <span>equipo</span>?</h2>
+          <div>
+            <p>Respondé cuatro preguntas y te sugerimos cómo trabajar juntos: un diagnóstico del Observatorio o un taller del Laboratorio.</p>
+            <button class="btn btn--principal" data-abrir-diagnostico>Llevá CognitIA a tu equipo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--pegada" id="equipo" aria-labelledby="equipo-titulo">
+      <div class="envoltorio">
+        <div class="cabeza">
+          <h2 class="titulo" id="equipo-titulo">Quiénes somos</h2>
+          <p class="bajada">CognitIA es uno de los proyectos de AI+Equipo, en la Subsecretaría de Comunicación Digital.</p>
+        </div>
+        <div class="equipo" id="inicio-equipo"></div>
+        <div class="colaboradores">
+          <div class="colaboradores__cabeza"><h3>Colaboradores</h3><p>Compañeros de la Subse que nos dieron una mano en el camino.</p></div>
+          <div class="colaboradores__fila" id="inicio-colaboradores"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===================== LABORATORIO ===================== -->
+  <div class="vista" data-vista="laboratorio">
+    <header class="portada-linea verde">
+      <div class="envoltorio">
+        <a class="portada-linea__volver" href="#inicio">Volver al inicio</a>
+        <h1>Laboratorio</h1>
+        <p id="lab-bajada"></p>
+      </div>
+    </header>
+    <section class="seccion">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo">Formatos</h2></div>
+        <div class="grilla-3" id="lab-formatos"></div>
+      </div>
+    </section>
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo">Bitácora</h2><p class="bajada">Lo que hicimos y lo que aprendimos en el camino.</p></div>
+        <div class="bitacora" id="lab-bitacora"></div>
+      </div>
+    </section>
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio" data-llamado></div>
+    </section>
+  </div>
+
+  <!-- ===================== ARTÍCULO DE LA CHARLA ===================== -->
+  <div class="vista" data-vista="charla-ia-sin-humo">
+    <section class="seccion">
+      <div class="envoltorio">
+        <a class="portada-linea__volver" href="#laboratorio">Volver al Laboratorio</a>
+        <article class="articulo">
+          <span class="sticker verde">Laboratorio</span>
+          <h1 class="titulo" style="margin-top:22px" id="charla-titulo"></h1>
+          <p class="articulo__meta" id="charla-meta"></p>
+          <div class="articulo__cuerpo" id="charla-cuerpo"></div>
+        </article>
+        <div class="galeria" id="charla-galeria"></div>
+        <div class="kit">
+          <div>
+            <h2>Kit de la actividad</h2>
+            <p>Un conjunto de recursos visuales para inspirar y darle singularidad a presentaciones dinámicas en Claude. Es el que usamos en la actividad.</p>
+          </div>
+          <a class="btn" id="charla-kit" target="_blank" rel="noopener">Descargá el kit</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===================== OBSERVATORIO ===================== -->
+  <div class="vista" data-vista="observatorio">
+    <header class="portada-linea rosa">
+      <div class="envoltorio">
+        <a class="portada-linea__volver" href="#inicio">Volver al inicio</a>
+        <h1>Observatorio</h1>
+        <p id="obs-bajada"></p>
+      </div>
+    </header>
+    <section class="seccion">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo">Qué analizamos</h2></div>
+        <div class="grilla-2" id="obs-analizamos"></div>
+      </div>
+    </section>
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo">Cómo trabajamos</h2></div>
+        <ol class="pasos" id="obs-pasos"></ol>
+      </div>
+    </section>
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio" data-llamado></div>
+    </section>
+  </div>
+
+  <!-- ===================== RECURSOS ===================== -->
+  <div class="vista" data-vista="recursos">
+    <header class="portada-linea amarillo">
+      <div class="envoltorio">
+        <a class="portada-linea__volver" href="#inicio">Volver al inicio</a>
+        <h1>Recursos</h1>
+        <p id="rec-bajada"></p>
+      </div>
+    </header>
+    <section class="seccion">
+      <div class="envoltorio">
+        <div class="prompt">
+          <div class="prompt__intro">
+            <span class="sticker magenta" style="color:#fff">Prompt</span>
+            <h2 style="margin-top:20px" id="prompt-titulo"></h2>
+            <p id="prompt-bajada"></p>
+          </div>
+          <div class="prompt__caja">
+            <pre id="prompt-texto"></pre>
+            <div class="prompt__pie"><button class="btn btn--principal prompt__copiar" id="prompt-copiar">Copiar prompt</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="seccion seccion--pegada">
+      <div class="envoltorio">
+        <div class="cabeza"><h2 class="titulo">Biblioteca</h2></div>
+        <div class="filtros" id="rec-filtros" role="group" aria-label="Filtrar recursos por tipo"></div>
+        <ul class="recursos" id="rec-lista"></ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="envoltorio">
+    <span>CognitIA, un proyecto de AI+Equipo | SSCDI</span>
+    <span>Pensar antes de delegar</span>
+  </div>
+</footer>
+
+<!-- ===================== MANIFIESTO (pantalla completa) ===================== -->
+<div class="slides" data-vista="manifiesto" id="slides" role="region" aria-roledescription="presentación" aria-label="Manifiesto de CognitIA">
+  <div class="slides__barra">
+    <a class="slides__marca" href="#inicio">COGNIT<span>IA</span></a>
+    <a class="slides__cerrar" href="#inicio">Cerrar</a>
+  </div>
+  <div class="slides__pista" id="slides-pista"></div>
+  <div class="slides__controles">
+    <button class="slides__flecha" id="slide-ant" aria-label="Anterior">←</button>
+    <div class="slides__puntos" id="slides-puntos"></div>
+    <button class="slides__flecha" id="slide-sig" aria-label="Siguiente">→</button>
+  </div>
+</div>
+
+<dialog class="diag" id="diagnostico" aria-labelledby="diag-titulo"><div class="diag__marco" id="diag-contenido"></div></dialog>
+<dialog class="visor" id="visor"><img alt=""><p></p></dialog>
+
+<script src="contenido.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
