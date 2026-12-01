@@ -235,7 +235,7 @@ function pintarResultado(){
     const datos = { nombre: f.nombre.value, area: f.area.value, mail: f.mail.value, comentario: f.comentario.value, resultado: r.nombre, respuestas: resumen() };
     const cierre = (t, p) => caja.innerHTML = `${arriba(100)}<h2>${t}</h2><p>${p}</p><div class="diag__abajo"><span></span><button class="btn btn--principal" data-cerrar>Cerrar</button></div>`;
     if (demo) return cierre("Así se vería el envío", `En la versión publicada, este pedido llega a la planilla de CognitIA con el resultado <strong>${esc(r.nombre)}</strong> y todas las respuestas. En este prototipo no se envió nada.`);
-    const cuerpo = new FormData();
+    const cuerpo = new URLSearchParams();
     Object.entries(GOOGLE_FORM.campos).forEach(([k, entry]) => { if (entry) cuerpo.append(entry, datos[k]); });
     try {
       await fetch(GOOGLE_FORM.accion, { method: "POST", mode: "no-cors", body: cuerpo });

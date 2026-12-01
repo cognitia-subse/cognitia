@@ -227,6 +227,13 @@ const DIAGNOSTICO = {
    entry.XXXX de cada pregunta. Mientras esté vacío, no se envía nada.
    ===================================================================== */
 const GOOGLE_FORM = {
-  accion: "",
-  campos: { nombre: "", area: "", mail: "", comentario: "", resultado: "", respuestas: "" }
+  accion: "https://docs.google.com/forms/d/e/1FAIpQLSfiptrO-l-W5aXK0XyaipGPuLgNPQwndh29gbhlv600dPYITA/formResponse",
+  campos: {
+    nombre:     "entry.152425087",
+    area:       "entry.1311866433",
+    mail:       "entry.518398309",
+    comentario: "entry.1491146939",
+    resultado:  "entry.916829990",
+    respuestas: "entry.136938857"
+  }
 };
